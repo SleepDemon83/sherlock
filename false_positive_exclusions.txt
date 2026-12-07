@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -19,7 +20,6 @@ LushStories
 ObservableHQ
 Odysee
 PCGamer
-Rajce.net
 Rarible
 Realmeye
 Reddit
@@ -28,6 +28,7 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
