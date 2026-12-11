@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BoardGameGeek
 Championat
 Chatujme.cz
 Codolio
@@ -17,10 +18,11 @@ Instapaper
 LinkedIn
 Linktree
 LushStories
-Minecraft
+Memrise
 ObservableHQ
 Odysee
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -29,7 +31,6 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -43,4 +44,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
