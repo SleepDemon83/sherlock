@@ -1,9 +1,11 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
+Audiojungle
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -12,7 +14,6 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-GitHub
 Hashnode
 Hubski
 Instapaper
@@ -20,7 +21,6 @@ LinkedIn
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -32,7 +32,6 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
