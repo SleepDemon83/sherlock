@@ -1,9 +1,9 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -20,10 +20,8 @@ LinkedIn
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -33,6 +31,8 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+TikTok
+Trakt
 TryHackMe
 Velomania
 Vero
