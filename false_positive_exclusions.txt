@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Blogger
 Championat
 Chatujme.cz
@@ -11,7 +12,6 @@ Cracked Forum
 DeviantArt
 Discord.bio
 GaiaOnline
-GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
@@ -31,9 +31,9 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-TikTok
 Trakt
 TryHackMe
+Velog
 Velomania
 Vero
 Wikipedia
