@@ -1,9 +1,9 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
 Blogger
 Championat
 Chatujme.cz
@@ -12,6 +12,7 @@ Cracked Forum
 DeviantArt
 Discord.bio
 GaiaOnline
+GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
@@ -33,7 +34,6 @@ SlideShare
 Spotify
 Trakt
 TryHackMe
-Velog
 Velomania
 Vero
 Wikipedia
@@ -48,3 +48,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
