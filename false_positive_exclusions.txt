@@ -1,18 +1,22 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Blogger
+Carbonmade
 Championat
 Chatujme.cz
 Codecademy
 Codolio
 Cracked Forum
+DMOJ
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+Gumroad
 Hashnode
 Hubski
 Instapaper
@@ -23,6 +27,7 @@ LushStories
 Memrise
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -32,6 +37,7 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -45,4 +51,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
